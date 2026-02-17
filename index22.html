@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenTime | Ultra Pomodoro</title>
+    <link rel="stylesheet" href="style22.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="glass-container">
+        <header>
+            <div class="status-tag">Focus Mode</div>
+            <button id="settings-btn"><i class="ph ph-gear-six"></i></button>
+        </header>
+
+        <div class="timer-display">
+            <svg class="progress-ring" width="300" height="300">
+                <circle class="progress-ring__background" stroke="#e2e8f0" stroke-width="8" fill="transparent" r="135" cx="150" cy="150"/>
+                <circle id="progress-bar" class="progress-ring__circle" stroke="#4f46e5" stroke-width="8" stroke-linecap="round" fill="transparent" r="135" cx="150" cy="150"/>
+            </svg>
+            <div class="time-text">
+                <span id="minutes">25</span>:<span id="seconds">00</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="reset-btn" class="secondary-btn"><i class="ph ph-arrow-counter-clockwise"></i></button>
+            <button id="start-btn" class="main-btn"><i class="ph ph-play-fill"></i></button>
+            <button id="skip-btn" class="secondary-btn"><i class="ph ph-skip-forward"></i></button>
+        </div>
+
+        <div class="mode-switcher">
+            <button class="active" data-time="25">Pomodoro</button>
+            <button data-time="5">Short Break</button>
+            <button data-time="15">Long Break</button>
+        </div>
+    </div>
+
+    <script src="script22.js"></script>
+</body>
+</html>
